@@ -1,0 +1,8 @@
+streamlit
+librosa
+numpy
+torch
+transformers
+soundfile
+pandas
+plotly
